@@ -1,0 +1,8 @@
+{
+  "name": "Lumina Studio",
+  "description": "An immersive suite of AI-powered creative and utility tools including a mood-responsive story generator, neon arcade games, professional marketing generators, and financial dashboards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
